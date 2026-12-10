@@ -13,7 +13,7 @@ Homer MVP has three business flows:
 1. `homer-setup`
    - Initialize one book project.
    - Create `.homer/` infrastructure.
-   - Create or update Codex adapter files using the same source/generated split as Trellis.
+   - Create or update Codex adapter files using the same source/generated split.
    - Scan existing chapters and establish `.homer/state/chapters.json`.
    - Confirm status for existing chapters during setup/import.
 
@@ -72,7 +72,7 @@ Homer-owned infrastructure is structured:
   adapters/
 ```
 
-Trellis-style generated adapter layer:
+Generated adapter layer:
 
 ```text
 .agents/skills/    # Shared agent skills where applicable.
@@ -320,7 +320,7 @@ After setup, if accepted chapters exist, generate public lore and tracking.
 
 ## Agent Adapters
 
-Implement platform support following Trellis conventions:
+Implement platform support using the existing adapter conventions:
 
 - Canonical Homer infrastructure lives under `.homer/`.
 - Shared skills may be generated under `.agents/skills/`.
@@ -328,7 +328,7 @@ Implement platform support following Trellis conventions:
 - Claude Code-specific skills, commands, hooks, and settings may be generated under `.claude/`.
 - OpenCode-specific skills, commands, plugins, and package metadata may be generated under `.opencode/`.
 - Adapter files are generated from Homer templates/specs, not treated as the source of truth.
-- Hooks are included following Trellis-style organization. Hooks must support the workflow but skills/scripts must still work if hooks are not enabled.
+- Hooks are included following the same organization. Hooks must support the workflow but skills/scripts must still work if hooks are not enabled.
 
 ## Hard Rules
 
